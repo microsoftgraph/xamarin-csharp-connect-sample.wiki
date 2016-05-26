@@ -6,7 +6,7 @@ Since MSAL does not target the .NETPortable framework, you'll need to remove the
 
 Removing the Windows Phone project is easy. Simply locate the Windows Phone 8.1 project in your solution. Right-click the project name, and select **Remove** from the menu.
 
-![](/XamarinFormsWithMSAL/RemoveWinPhone8.png "Find and remove the Windows Phone 8.1 project")
+![](https://github.com/microsoftgraph/xamarin-csharp-connect-sample/blob/master/readme-images/RemoveWinPhone8.png "Find and remove the Windows Phone 8.1 project")
 
 ##Remove the Windows Phone 8.1 build target
 
@@ -14,15 +14,15 @@ Removing the Windows Phone 8.1 build target requires a few extra steps, because 
 
 1. Right-click the PCL project name, and select **Manage NuGet Packages**. 
 2. In the NuGet Package Manager page, select the **Installed** tab, and you'll see the **Xamarin.Forms** package. Note the version number that you're using so that you'll know which version to choose when you re-install the package (unless you want to upgrade to the latest stable version). 
-    ![](/XamarinFormsWithMSAL/NuGetXamFormsRemove.png "Uninstall the Xamarin.Forms package in the Package Manager")
+    ![](https://github.com/microsoftgraph/xamarin-csharp-connect-sample/blob/master/readme-images/NuGetXamFormsRemove.png "Uninstall the Xamarin.Forms package in the Package Manager")
 3. Select the **Uninstall** button to remove the Xamarin.Forms package.
 4. Right-click the PCL project (at the top of the Solution Explorer), and select **Properties**.
 5. From the **Library** tab of the Project properties page, select the **Change** button at the bottom of the **Targeting** section.
-    ![](/XamarinFormsWithMSAL/PCLProjects.png "Select the Change button in the PCL project properties page")
+    ![](https://github.com/microsoftgraph/xamarin-csharp-connect-sample/blob/master/readme-images/PCLProjects.png "Select the Change button in the PCL project properties page")
 6. In the **Change Targets** window, uncheck the Windows Phone 8.1 target. Select OK.
-    ![](/XamarinFormsWithMSAL/RemoveWinPhone8Target.png "Uncheck the Windows Phone 8.1 target")
+    ![](https://github.com/microsoftgraph/xamarin-csharp-connect-sample/blob/master/readme-images/RemoveWinPhone8Target.png "Uncheck the Windows Phone 8.1 target")
 7. Return to the NuGet Package Manager page. Select the **Browse** tab. Use the search box at the top to find and reinstall the **Xamarin.Forms** package.
 8. Select the Include pre-release box next to the search box and search for **Microsoft.Identity**. This is the MSAL package. Install the latest version of the package.
-    ![](/XamarinFormsWithMSAL/MSALPackage.png "Install the Microsoft.Identity package")
+    ![](https://github.com/microsoftgraph/xamarin-csharp-connect-sample/blob/master/readme-images/MSALPackage.png "Install the Microsoft.Identity package")
 
 Now you can get started writing code that uses MSAL to authenticate users with either work or school or consumer Microsoft accounts. Be sure to add MSAL to all of the projects in your Xamarin Forms solution, not just the PCL.
