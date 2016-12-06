@@ -20,7 +20,7 @@ Removing the Windows Phone 8.1 build target requires a few extra steps, because 
 5. From the **Library** tab of the Project properties page, select the **Change** button at the bottom of the **Targeting** section.
     ![](https://github.com/microsoftgraph/xamarin-csharp-connect-sample/blob/master/readme-images/PCLProjects.png "Select the Change button in the PCL project properties page")
 6. In the **Change Targets** window, uncheck the Windows Phone 8.1 target. Select OK.
-    ![](https://github.com/microsoftgraph/xamarin-csharp-connect-sample/blob/master/readme-images/RemoveWinPhone8Target.png "Uncheck the Windows Phone 8.1 target")
+    ![](https://github.com/microsoftgraph/xamarin-csharp-connect-sample/blob/master/readme-images/RemoveWinPhone8Target.png "Uncheck the Windows Phone 8.1 and Windows Phone Silverlight 8.1 targets")
 7. Return to the NuGet Package Manager page. Select the **Browse** tab. Use the search box at the top to find and reinstall the **Xamarin.Forms** package.
 8. Select the Include pre-release box next to the search box and search for **Microsoft.Identity**. This is the MSAL package. Install the latest version of the package.
     ![](https://github.com/microsoftgraph/xamarin-csharp-connect-sample/blob/master/readme-images/MSALPackage.png "Install the Microsoft.Identity package")
